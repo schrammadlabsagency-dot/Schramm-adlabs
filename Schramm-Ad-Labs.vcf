@@ -1,0 +1,19 @@
+BEGIN:VCARD
+VERSION:3.0
+N:;Schramm Ad Labs;;;
+FN:Schramm Ad Labs
+ORG:Schramm Ad Labs
+TEL;TYPE=CELL,VOICE,pref:+917506113382
+TEL;TYPE=WORK:+917304148788
+EMAIL;TYPE=WORK:gauravv@schrammadlabs.com
+item1.URL:https://www.schrammadlabs.com/
+item1.X-ABLabel:Website
+item2.URL:https://wa.me/917304148788
+item2.X-ABLabel:WhatsApp
+item3.URL:https://www.linkedin.com/company/schramm-adlabs/
+item3.X-ABLabel:LinkedIn
+item4.URL:https://www.instagram.com/schramm_ad_labs/
+item4.X-ABLabel:Instagram
+item5.URL:https://www.facebook.com/SchrammAdLabs
+item5.X-ABLabel:Facebook
+END:VCARD
