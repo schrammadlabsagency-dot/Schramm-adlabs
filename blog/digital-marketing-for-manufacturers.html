@@ -241,6 +241,101 @@
 .blog-wa{position:fixed;right:18px;bottom:18px;width:54px;height:54px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 24px rgba(0,0,0,.35);z-index:999}
 .blog-wa svg{width:28px;height:28px;fill:#fff}
 @media(max-width:760px){.blog-main .post-wrap{padding-top:130px}.blog-main .post{font-size:16.5px}.blog-main .inline-cta{flex-direction:column;align-items:flex-start}.blog-main .svc-grid,.blog-main .why-grid,.blog-main .audit-box{grid-template-columns:1fr}}
+.blog-main .journey,.blog-main .funnel{margin:30px 0 26px;padding:26px 24px 22px;border-radius:22px;border:1px solid rgba(91,155,255,.28);background:radial-gradient(600px 200px at 50% 0,rgba(54,105,176,.32),transparent),rgba(255,255,255,.025);overflow:hidden}
+.blog-main .jr-head{text-align:center;margin-bottom:22px}.blog-main .jr-head b{display:block;color:#fff;font-size:20px;margin-top:2px}
+.blog-main .jr-track{position:relative;display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.blog-main .jr-line{position:absolute;left:10%;right:10%;top:30px;height:3px;background:rgba(255,255,255,.1);border-radius:3px}
+.blog-main .jr-fill{position:absolute;left:0;top:0;bottom:0;width:0;background:linear-gradient(90deg,#3669B0,#5b9bff);border-radius:3px;box-shadow:0 0 12px #5b9bff}
+.blog-main .jr-dot{position:absolute;top:50%;left:0;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:#fff;box-shadow:0 0 0 5px rgba(91,155,255,.35),0 0 18px #5b9bff}
+.blog-main .journey.play .jr-fill{animation:jrFill 8s cubic-bezier(.5,0,.3,1) infinite}
+.blog-main .journey.play .jr-dot{animation:jrDot 8s cubic-bezier(.5,0,.3,1) infinite}
+@keyframes jrFill{0%{width:0}80%,100%{width:100%}}
+@keyframes jrDot{0%{left:0;opacity:1}80%{left:100%;opacity:1}90%,100%{left:100%;opacity:0}}
+.blog-main .jr-step{position:relative;text-align:center;z-index:1}
+.blog-main .jr-ico{position:relative;width:60px;height:60px;margin:0 auto 12px;border-radius:18px;display:grid;place-items:center;background:#0b1430;border:1px solid rgba(91,155,255,.35);transition:transform .4s,background .4s,box-shadow .4s}
+.blog-main .jr-ico svg{width:26px;height:26px;fill:#8fb8ff;transition:fill .4s}
+.blog-main .jr-ico i{position:absolute;inset:-6px;border-radius:22px;border:2px solid #5b9bff;opacity:0}
+.blog-main .jr-step b{display:block;color:#fff;font-size:15.5px;margin-bottom:4px}
+.blog-main .jr-step span{display:block;font-size:13px;line-height:1.45;color:#a9b6cc}
+.blog-main .journey.play .jr-ico{animation:jrPop 8s infinite;animation-delay:calc(var(--i)*1.6s)}
+.blog-main .journey.play .jr-ico svg{animation:jrSvg 8s infinite;animation-delay:calc(var(--i)*1.6s)}
+.blog-main .journey.play .jr-ico i{animation:jrRing 8s infinite;animation-delay:calc(var(--i)*1.6s)}
+@keyframes jrPop{0%,18%{transform:scale(1);background:#0b1430}3%,10%{transform:scale(1.14);background:#3669B0;box-shadow:0 10px 30px rgba(91,155,255,.45)}}
+@keyframes jrSvg{0%,18%{fill:#8fb8ff}3%,10%{fill:#fff}}
+@keyframes jrRing{0%{opacity:.9;transform:scale(.9)}12%,100%{opacity:0;transform:scale(1.35)}}
+.blog-main .journey figcaption{text-align:center;font-size:14px;color:#a9b6cc;margin-top:18px}
+.blog-main .fn-wrap{position:relative;padding-bottom:6px}
+.blog-main .fn-layers{display:grid;gap:10px;justify-items:center}
+.blog-main .fn-l{width:var(--w);display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 20px;border-radius:14px;background:linear-gradient(90deg,rgba(54,105,176,.55),rgba(91,155,255,.25));border:1px solid rgba(91,155,255,.4);opacity:0;transform:translateY(16px) scaleX(.85);transition:opacity .6s var(--d),transform .6s var(--d)}
+.blog-main .fn-l b{color:#fff;font-size:16px}.blog-main .fn-l span{color:#dbe6f7;font-size:13.5px;text-align:right}
+.blog-main .funnel.play .fn-l{opacity:1;transform:none}
+.blog-main .fn-l:last-child{background:linear-gradient(90deg,#3669B0,#5b9bff);box-shadow:0 10px 30px rgba(91,155,255,.35)}
+.blog-main .fn-drops{position:absolute;inset:0;pointer-events:none}
+.blog-main .fn-drops i{position:absolute;top:-8px;width:8px;height:8px;border-radius:50%;background:#fff;box-shadow:0 0 10px #5b9bff;opacity:0}
+.blog-main .fn-drops i:nth-child(1){left:12%;--x:38%}.blog-main .fn-drops i:nth-child(2){left:30%;--x:20%}.blog-main .fn-drops i:nth-child(3){left:48%;--x:2%}
+.blog-main .fn-drops i:nth-child(4){left:62%;--x:-12%}.blog-main .fn-drops i:nth-child(5){left:78%;--x:-28%}.blog-main .fn-drops i:nth-child(6){left:90%;--x:-40%}
+.blog-main .funnel.play .fn-drops i{animation:fnDrop 3.2s ease-in infinite}
+.blog-main .funnel.play .fn-drops i:nth-child(2){animation-delay:.5s}.blog-main .funnel.play .fn-drops i:nth-child(3){animation-delay:1s}.blog-main .funnel.play .fn-drops i:nth-child(4){animation-delay:1.5s}.blog-main .funnel.play .fn-drops i:nth-child(5){animation-delay:2s}.blog-main .funnel.play .fn-drops i:nth-child(6){animation-delay:2.5s}
+@keyframes fnDrop{0%{opacity:0;transform:translate(0,0)}10%{opacity:1}85%{opacity:1;transform:translate(var(--x),210px) scale(.8)}100%{opacity:0;transform:translate(var(--x),230px) scale(.4)}}
+.blog-main .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.blog-main .rv.in{opacity:1;transform:none}
+@media(max-width:760px){
+.blog-main .jr-track{grid-template-columns:1fr;gap:16px}
+.blog-main .jr-line{left:29px;right:auto;top:30px;bottom:30px;width:3px;height:auto}
+.blog-main .jr-fill{width:100%!important;height:0}.blog-main .journey.play .jr-fill{animation:jrFillV 8s cubic-bezier(.5,0,.3,1) infinite}
+.blog-main .jr-dot{left:50%!important;top:0;margin:-7px 0 0 -7px}.blog-main .journey.play .jr-dot{animation:jrDotV 8s cubic-bezier(.5,0,.3,1) infinite}
+@keyframes jrFillV{0%{height:0}80%,100%{height:100%}}
+@keyframes jrDotV{0%{top:0;opacity:1}80%{top:100%;opacity:1}90%,100%{top:100%;opacity:0}}
+.blog-main .jr-step{display:grid;grid-template-columns:60px 1fr;column-gap:16px;text-align:left;align-items:center}
+.blog-main .jr-ico{margin:0;grid-row:span 2}.blog-main .jr-step b{margin:0;align-self:end}.blog-main .jr-step span{align-self:start}
+.blog-main .fn-l{width:100%!important;flex-direction:column;align-items:flex-start;gap:2px}.blog-main .fn-l span{text-align:left}
+.blog-main .fn-drops{display:none}}
+@media(prefers-reduced-motion:reduce){.blog-main *{animation:none!important;transition:none!important}.blog-main .fn-l,.blog-main .rv{opacity:1;transform:none}.blog-main .jr-fill{width:100%}}
+
+.blog-main .seo-sim{margin:30px 0 26px;padding:26px 22px 20px;border-radius:22px;border:1px solid rgba(91,155,255,.28);background:radial-gradient(600px 200px at 50% 0,rgba(54,105,176,.32),transparent),rgba(255,255,255,.025)}
+.blog-main .ss-stages{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:-6px 0 18px}
+.blog-main .ss-stages span{font-size:12px;font-weight:700;padding:6px 11px;border-radius:999px;border:1px solid rgba(255,255,255,.12);color:#8796ad;transition:all .35s}
+.blog-main .ss-stages span.on{background:#3669B0;border-color:#5b9bff;color:#fff;box-shadow:0 0 16px rgba(91,155,255,.45)}
+.blog-main .ss-stages span.done{color:#cfe0ff;border-color:rgba(91,155,255,.45)}
+.blog-main .ss-grid{display:grid;grid-template-columns:1.45fr 1fr;gap:18px;align-items:stretch}
+.blog-main .ss-browser{background:#fff;border-radius:16px;overflow:hidden;color:#202124;box-shadow:0 20px 40px -18px rgba(0,0,0,.6);position:relative}
+.blog-main .ss-bar{display:flex;align-items:center;gap:6px;padding:9px 12px;background:#eef1f5;border-bottom:1px solid #dde3ea}
+.blog-main .ss-bar i{width:9px;height:9px;border-radius:50%;background:#ff5f57}.blog-main .ss-bar i:nth-child(2){background:#febc2e}.blog-main .ss-bar i:nth-child(3){background:#28c840}
+.blog-main .ss-bar span{margin-left:8px;font-size:12px;color:#5f6368;font-family:Arial,sans-serif}
+.blog-main .ss-search{display:flex;align-items:center;gap:10px;margin:14px 14px 6px;padding:10px 16px;border:1px solid #dfe1e5;border-radius:24px;box-shadow:0 1px 6px rgba(32,33,36,.18);font-family:Arial,sans-serif;font-size:14px;min-height:42px}
+.blog-main .ss-search svg{width:18px;height:18px;fill:#9aa0a6;flex:none}
+.blog-main .ss-caret{width:1.5px;height:18px;background:#1a73e8;animation:ssBlink .9s steps(1) infinite}
+@keyframes ssBlink{50%{opacity:0}}
+.blog-main .ss-results{position:relative;height:385px;overflow:hidden;margin:0 6px}
+.blog-main .sr-row{position:absolute;left:0;right:0;top:0;height:70px;padding:8px 12px;border-radius:12px;font-family:Arial,sans-serif;transform:translateY(calc(var(--r,0)*75px + 6px));opacity:0;transition:transform .9s cubic-bezier(.6,0,.25,1),opacity .5s,background .5s,box-shadow .5s}
+.blog-main .seo-sim.show-res .sr-row{opacity:1}
+.blog-main .sr-row small{display:block;font-size:11.5px;color:#4d5156;line-height:1.3}
+.blog-main .sr-row b{display:block;color:#1a0dab;font-size:15.5px;font-weight:400;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.blog-main .sr-row b em{font-style:normal;color:#70757a;font-size:12px;margin-left:6px}
+.blog-main .sr-row span{display:block;font-size:12.5px;color:#4d5156;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.blog-main .sr-row.you{opacity:0!important;background:#fff}
+.blog-main .seo-sim.you-in .sr-row.you{opacity:1!important;background:#eaf2ff;box-shadow:inset 0 0 0 2px #1a73e8}
+.blog-main .seo-sim.you-top .sr-row.you{background:#e3efff;box-shadow:inset 0 0 0 2px #1a73e8,0 8px 22px rgba(26,115,232,.3)}
+.blog-main .sr-tag{position:absolute;right:10px;top:10px;font-style:normal;font-size:12px;font-weight:800;color:#fff;background:#1a73e8;border-radius:999px;padding:3px 9px;opacity:0;transform:scale(.5);transition:all .4s}
+.blog-main .seo-sim.you-top .sr-tag{opacity:1;transform:none}
+.blog-main .ss-miss{position:absolute;left:12px;right:12px;bottom:12px;padding:10px 14px;border-radius:10px;background:#fdecea;color:#b3261e;font:600 13px Arial,sans-serif;opacity:0;transform:translateY(10px);transition:all .4s}
+.blog-main .seo-sim.missing .ss-miss{opacity:1;transform:none}
+.blog-main .ss-side{display:flex;flex-direction:column;gap:14px}
+.blog-main .ss-msg{min-height:74px;padding:14px 16px;border-radius:14px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);color:#fff;font-weight:700;font-size:15.5px;line-height:1.45;transition:opacity .3s}
+.blog-main .ss-msg small{display:block;font-weight:500;color:#a9b6cc;font-size:13px;margin-top:4px}
+.blog-main .ss-meter{padding:14px 16px;border-radius:14px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1)}
+.blog-main .ss-mtop{display:flex;justify-content:space-between;font-size:13px;color:#a9b6cc;margin-bottom:9px}.blog-main .ss-mtop b{color:#fff;font-size:15px}
+.blog-main .ss-mbar{height:10px;border-radius:10px;background:rgba(255,255,255,.08);overflow:hidden}
+.blog-main .ss-mbar i{display:block;height:100%;width:0;border-radius:10px;background:linear-gradient(90deg,#e5484d,#f5a524 40%,#5b9bff 75%,#3ddc97);transition:width .9s cubic-bezier(.6,0,.25,1)}
+.blog-main .ss-chips{display:flex;flex-wrap:wrap;gap:7px}
+.blog-main .ss-chips span{font-size:12px;font-weight:700;padding:6px 10px;border-radius:999px;background:rgba(91,155,255,.14);border:1px solid rgba(91,155,255,.4);color:#cfe0ff;opacity:0;transform:translateY(8px) scale(.9);transition:all .35s}
+.blog-main .ss-chips span.on{opacity:1;transform:none}
+.blog-main .ss-leads{display:grid;gap:8px}
+.blog-main .ss-lead{display:flex;gap:10px;align-items:center;padding:10px 12px;border-radius:12px;background:rgba(61,220,151,.1);border:1px solid rgba(61,220,151,.4);color:#e9fff4;font-size:13.5px;animation:ssIn .45s cubic-bezier(.3,1.4,.5,1) both}
+.blog-main .ss-lead i{flex:none;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:#3ddc97;color:#05301e;font-style:normal;font-weight:800}
+.blog-main .ss-lead b{display:block;color:#fff;font-size:13.5px}.blog-main .ss-lead span{font-size:12px;color:#b7e9d2}
+@keyframes ssIn{from{opacity:0;transform:translateX(20px) scale(.95)}to{opacity:1;transform:none}}
+.blog-main .seo-sim figcaption{text-align:center;font-size:12.5px;color:#8796ad;margin-top:16px}
+@media(max-width:760px){.blog-main .ss-grid{grid-template-columns:1fr}.blog-main .ss-results{height:345px}.blog-main .sr-row{height:60px;transform:translateY(calc(var(--r,0)*67px + 4px))}.blog-main .sr-row span,.blog-main .sr-row b em{display:none}.blog-main .sr-row b{padding-right:40px}.blog-main .ss-stages span{font-size:11px;padding:5px 9px}}
 </style>
 </head><body><div class="blog-progress" id="blogProgress"></div><div class="top-utility"><div class="wrap top-utility-in"><div class="top-message">Digital Marketing • AI Marketing • Performance • Business Growth</div><div class="top-actions"><div class="social-top"><a href="https://www.instagram.com/schramm_ad_labs/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram"><img src="/instagram.png" alt="Instagram" width="22" height="22"></a><a href="https://www.linkedin.com/company/schramm-adlabs/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><img src="/linkedin.png" alt="LinkedIn" width="22" height="22"></a><a href="https://www.facebook.com/SchrammAdLabs" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook"><img src="/facebook.png" alt="Facebook" width="22" height="22"></a></div><a class="call-ico" href="tel:+917304148788" aria-label="Call +91 7304148788" title="Call us"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg></a><a class="wa-link wa-btn" href="https://wa.me/917304148788" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><img src="/whatsapp.png" alt="" width="16" height="16"><span>+91 7304148788</span></a></div></div></div><header class="site-nav"><div class="wrap nav-in"><a class="brand" href="/"><img src="/Schramm_AdLabs_logo.png" alt="Schramm AdLabs"></a><nav class="navlinks">
 <a class="nav-home" href="/">Home</a>
@@ -269,7 +364,7 @@
 <li><a href="#why">Why manufacturers need digital marketing now</a></li>
 <li><a href="#buyers">How B2B buyers find manufacturers today</a></li>
 <li><a href="#website">Step 1: A website that works like a salesperson</a></li>
-<li><a href="#seo">Step 2: SEO for manufacturers</a></li>
+<li><a href="#seo">Step 2: SEO for manufacturers (with animated example)</a></li>
 <li><a href="#ads">Step 3: Google Ads that bring real enquiries</a></li>
 <li><a href="#linkedin">Step 4: LinkedIn and social media</a></li>
 <li><a href="#aeo">Step 5: Get found in AI search (AEO)</a></li>
@@ -300,6 +395,11 @@
 <li>They check LinkedIn, Google reviews and sometimes ask an AI tool like ChatGPT or Google's AI answers for options.</li>
 <li>They shortlist two to four suppliers and send enquiries by form, phone, email or WhatsApp.</li>
 </ol>
+<figure class="journey" id="journey" aria-label="Animated B2B buyer journey from search to order">
+<div class="jr-head"><span class="promo-badge">THE B2B BUYER JOURNEY</span><b>Where manufacturers win, or lose, the order</b></div>
+<div class="jr-track"><div class="jr-line"><i class="jr-fill"></i><i class="jr-dot"></i></div><div class="jr-step" style="--i:0"><div class="jr-ico"><svg viewBox="0 0 24 24"><path d="M10.5 3a7.5 7.5 0 0 1 6 12l4.3 4.3-1.4 1.4-4.3-4.3A7.5 7.5 0 1 1 10.5 3Zm0 2a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11Z"/></svg><i></i></div><b>Search</b><span>Buyer searches "your product + manufacturer" on Google or asks AI</span></div><div class="jr-step" style="--i:1"><div class="jr-ico"><svg viewBox="0 0 24 24"><path d="M3 4h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1h-7v2h3v2H7v-2h3v-2H3a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1Zm1 2v10h16V6H4Zm2 2h6v2H6V8Zm0 3h9v2H6v-2Z"/></svg><i></i></div><b>Website</b><span>Lands on your product page with specs, catalogue and proof</span></div><div class="jr-step" style="--i:2"><div class="jr-ico"><svg viewBox="0 0 24 24"><path d="M12 2 4 5v6c0 5 3.4 9.6 8 11 4.6-1.4 8-6 8-11V5l-8-3Zm-1.2 13.6-3.5-3.5 1.4-1.4 2.1 2.1 4.9-4.9 1.4 1.4-6.3 6.3Z"/></svg><i></i></div><b>Trust</b><span>Checks certifications, clients, LinkedIn and Google reviews</span></div><div class="jr-step" style="--i:3"><div class="jr-ico"><svg viewBox="0 0 24 24"><path d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2Zm3 6v2h2V9H7Zm4 0v2h2V9h-2Zm4 0v2h2V9h-2Z"/></svg><i></i></div><b>Enquiry</b><span>Sends a form, call or WhatsApp. You reply fast</span></div><div class="jr-step" style="--i:4"><div class="jr-ico"><svg viewBox="0 0 24 24"><path d="M2 21V10l6 3V10l6 3V4h3l1 9h4v8H2Zm4-4v2h2v-2H6Zm5 0v2h2v-2h-2Zm5 0v2h2v-2h-2Z"/></svg><i></i></div><b>Order</b><span>Quote, follow-up and a new long-term customer</span></div></div>
+<figcaption>Every step is a chance to win the buyer. Digital marketing makes sure you show up and stand out at each one.</figcaption>
+</figure>
 <p>Every step above is a place where you can win or lose the order. A good digital marketing system makes sure you show up and look credible at each one.</p>
 
 <h2 id="website">Step 1: A website that works like a salesperson</h2>
@@ -318,6 +418,25 @@
 <div class="inline-cta"><div><b>Does your website explain your products better than your competitors' websites do?</b><span>We build fast, enquiry-focused websites for manufacturers, with product pages, specifications, catalogues and lead forms that work.</span></div><a class="btn primary" href="/services#web">See Website Services →</a></div>
 <h2 id="seo">Step 2: SEO for manufacturers</h2>
 <p>Search engine optimization (SEO) helps your website appear in Google's free results when buyers search for what you make. For manufacturers, SEO is often the most cost-effective long-term channel, because industrial searches are specific and show clear buying intent.</p>
+<figure class="seo-sim" id="seoSim" aria-label="Animation: a manufacturer is not visible on Google, then after SEO ranks first and receives enquiries">
+<div class="jr-head"><span class="promo-badge">SEE WHAT SEO DOES FOR A MANUFACTURER</span><b>From invisible on Google to #1, and enquiries coming in</b></div>
+<div class="ss-stages"><span data-s="1">1. Buyer searches</span><span data-s="2">2. You're not visible</span><span data-s="3">3. SEO work</span><span data-s="4">4. Ranked on top</span><span data-s="5">5. Enquiries</span></div>
+<div class="ss-grid">
+<div class="ss-browser">
+<div class="ss-bar"><i></i><i></i><i></i><span>Google Search</span></div>
+<div class="ss-search"><svg viewBox="0 0 24 24"><path d="M10.5 3a7.5 7.5 0 0 1 6 12l4.3 4.3-1.4 1.4-4.3-4.3A7.5 7.5 0 1 1 10.5 3Zm0 2a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11Z"/></svg><span class="ss-q"></span><b class="ss-caret"></b></div>
+<div class="ss-results"><div class="sr-row" data-r="0"><small>competitor-a.com</small><b>Competitor A Industries</b><span>SS storage tanks, mixing vessels and process equipment manufacturer...</span></div><div class="sr-row" data-r="1"><small>competitor-b.in</small><b>Competitor B Engineering</b><span>Leading manufacturer of stainless steel tanks for pharma and food...</span></div><div class="sr-row" data-r="2"><small>competitor-c.com</small><b>Competitor C Fabricators</b><span>Custom SS and MS tanks. ISO certified. Request a quote today...</span></div><div class="sr-row" data-r="3"><small>competitor-d.co.in</small><b>Competitor D Process Systems</b><span>Storage tanks, reactors and pressure vessels. Pan-India supply...</span></div><div class="sr-row" data-r="4"><small>competitor-e.com</small><b>Competitor E Steel Works</b><span>Industrial storage tank manufacturer serving Maharashtra...</span></div><div class="sr-row you" data-r="9"><small>yourcompany.com</small><b>Your Company Pvt. Ltd. <em>★ 4.8 · Navi Mumbai</em></b><span>SS storage tank manufacturer in Navi Mumbai. 500 L to 50,000 L. Specs, catalogue &amp; quick quote.</span><i class="sr-tag">#1</i></div></div>
+<div class="ss-miss">✕ Your company is not on page 1. Buyers never see you.</div>
+</div>
+<div class="ss-side">
+<div class="ss-msg"></div>
+<div class="ss-meter"><div class="ss-mtop"><span>Your Google visibility</span><b class="ss-pct">0%</b></div><div class="ss-mbar"><i></i></div></div>
+<div class="ss-chips"><span>Keyword research</span><span>Product pages</span><span>Technical SEO</span><span>Google Business Profile</span><span>Content &amp; FAQs</span><span>Schema</span></div>
+<div class="ss-leads"></div>
+</div>
+</div>
+<figcaption>Illustration of a typical SEO journey. Results take consistent work over months and depend on competition.</figcaption>
+</figure>
 <h3>Choose the right keywords</h3>
 <p>Think the way your buyer searches, not the way your company describes itself internally. Good manufacturing keywords usually combine:</p>
 <ul>
@@ -413,6 +532,18 @@
 
 <h2 id="how-we-help">How Schramm AdLabs helps manufacturers grow</h2>
 <p>We are a <strong>B2B digital marketing agency in Navi Mumbai</strong> built for businesses with longer sales cycles, technical products and decision-makers who research before they buy. Instead of disconnected activities, we build one connected system that turns visibility into qualified enquiries.</p>
+<figure class="funnel" id="funnel" aria-label="Animated Schramm AdLabs growth engine for manufacturers">
+<div class="jr-head"><span class="promo-badge">OUR GROWTH ENGINE FOR MANUFACTURERS</span><b>From search visibility to orders</b></div>
+<div class="fn-wrap">
+<div class="fn-layers">
+<div class="fn-l" style="--w:100%;--d:0s"><b>Get Found</b><span>SEO · Google Ads · AI search</span></div>
+<div class="fn-l" style="--w:86%;--d:.25s"><b>Build Trust</b><span>Website · LinkedIn · Case studies</span></div>
+<div class="fn-l" style="--w:72%;--d:.5s"><b>Capture Enquiries</b><span>Landing pages · Forms · WhatsApp</span></div>
+<div class="fn-l" style="--w:58%;--d:.75s"><b>Win Orders</b><span>Tracking · Follow-up · Optimisation</span></div>
+</div>
+<div class="fn-drops" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+</div>
+</figure>
 <div class="svc-grid">
 <a class="svc" href="/services#web"><span>01</span><b>Manufacturing Websites</b><em>Product pages, specs, catalogues and enquiry forms that convert engineers and buyers.</em></a>
 <a class="svc" href="/services#seo"><span>02</span><b>SEO for Manufacturers</b><em>Rank for product, application and location searches your buyers actually use.</em></a>
@@ -460,4 +591,41 @@
 </div></section></main><footer class="footer"><div class="wave"><svg viewBox="0 0 1200 90" preserveAspectRatio="none"><path d="M0,55 C220,5 390,100 620,45 C850,-5 1020,85 1200,28" fill="none" stroke="#3669B0" stroke-width="2" opacity=".55"/><path d="M0,70 C250,25 430,105 650,58 C860,15 1040,95 1200,48" fill="none" stroke="#3669B0" stroke-width="1" opacity=".3"/></svg></div><div class="wrap"><div class="footergrid"><div><img src="/Schramm_AdLabs_logo.png" alt="Schramm AdLabs"><p>Relevant. Reliable. Realistic.<br>A Division of KBJ HR INDIA PRIVATE LIMITED.</p><div class="social-foot"><a href="https://www.instagram.com/schramm_ad_labs/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram"><img src="/instagram.png" alt="Instagram" width="22" height="22"></a><a href="https://www.linkedin.com/company/schramm-adlabs/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><img src="/linkedin.png" alt="LinkedIn" width="22" height="22"></a><a href="https://www.facebook.com/SchrammAdLabs" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook"><img src="/facebook.png" alt="Facebook" width="22" height="22"></a></div></div><div><h4>EXPLORE</h4><ul><li><a href="/">Home</a></li><li><a href="/about">About Us</a></li><li><a href="/services">Services</a></li><li><a href="/blog">Insights</a></li></ul></div><div><h4>SERVICES</h4><ul><li>SEO</li><li>Google Ads</li><li>Social Media</li><li>Web Development</li><li>Business Identity</li></ul></div><div><h4>CONTACT</h4><ul><li><a href="tel:+917304148788">+91 7304148788</a></li><li><a href="mailto:info@schrammadlabs.com">info@schrammadlabs.com</a></li><li>CBD Belapur, Navi Mumbai</li></ul></div></div><div class="bottom"><span>© 2026 Schramm AdLabs. All Rights Reserved.</span><span>Relevant. Reliable. Realistic.</span></div></div></footer><script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script><script src="/app.js"></script><script src="/upgrade.js"></script><script src="/responsive.js"></script><a class="blog-wa" href="https://wa.me/917304148788?text=Hi%20Schramm%20AdLabs%2C%20I%27m%20a%20manufacturer%20and%20I%27d%20like%20a%20free%20marketing%20audit." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.8 14.1c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1a17 17 0 0 1-1.7-.6 13.5 13.5 0 0 1-5.2-4.6 6 6 0 0 1-1.2-3.1A3.4 3.4 0 0 1 6.9 6.6a1.1 1.1 0 0 1 .8-.4h.6c.2 0 .4 0 .7.5l1 2.3a.6.6 0 0 1 0 .6 2.3 2.3 0 0 1-.4.6l-.5.5c-.2.2-.3.3-.1.7a8.4 8.4 0 0 0 1.6 2 7.7 7.7 0 0 0 2.3 1.4c.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2.2 1c.3.2.5.2.6.4a2.5 2.5 0 0 1-.2 1.2Z"/></svg></a>
 <script>(function(){var p=document.getElementById('blogProgress');window.addEventListener('scroll',function(){var h=document.documentElement;p.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';},{passive:true});
 document.querySelectorAll('a[href*="contact"],a[href^="tel:"],a[href*="wa.me"]').forEach(function(a){a.addEventListener('click',function(){if(window.gtag)gtag('event','generate_lead',{link_url:a.href,page:'blog_dm_manufacturers'});});});})();</script>
+<script>(function(){if(!('IntersectionObserver' in window)){document.querySelectorAll('.journey,.funnel').forEach(function(e){e.classList.add('play')});return;}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add(e.target.classList.contains('rv')?'in':'play');if(e.target.classList.contains('rv'))io.unobserve(e.target);}else if(!e.target.classList.contains('rv')){e.target.classList.remove('play');}});},{threshold:.25});
+document.querySelectorAll('.journey,.funnel').forEach(function(e){io.observe(e)});
+document.querySelectorAll('.blog-main .promo-hero,.blog-main .inline-cta,.blog-main .svc,.blog-main .why-grid>div,.blog-main .audit-box,.blog-main .post-cta,.blog-main .toc').forEach(function(e){e.classList.add('rv');io.observe(e)});})();</script>
+<script>(function(){
+var el=document.getElementById('seoSim');if(!el)return;
+var q=el.querySelector('.ss-q'),msg=el.querySelector('.ss-msg'),pct=el.querySelector('.ss-pct'),bar=el.querySelector('.ss-mbar i'),
+chips=el.querySelectorAll('.ss-chips span'),leads=el.querySelector('.ss-leads'),stages=el.querySelectorAll('.ss-stages span'),
+rows=el.querySelectorAll('.sr-row:not(.you)'),you=el.querySelector('.sr-row.you'),T=[],running=false;
+var Q='SS storage tank manufacturer in Navi Mumbai';
+function at(ms,f){T.push(setTimeout(f,ms))}
+function stage(n){stages.forEach(function(s){var k=+s.dataset.s;s.className=k===n?'on':(k<n?'done':'')})}
+function say(t,sub){msg.innerHTML=t+(sub?'<small>'+sub+'</small>':'')}
+function vis(v){pct.textContent=v+'%';bar.style.width=v+'%'}
+function rank(r){you.style.setProperty('--r',r);var k=0;rows.forEach(function(x){if(k===r)k++;x.style.setProperty('--r',k);k++})}
+function reset(){T.forEach(clearTimeout);T=[];el.classList.remove('show-res','missing','you-in','you-top');q.textContent='';leads.innerHTML='';
+chips.forEach(function(c){c.classList.remove('on')});you.style.setProperty('--r',9);rows.forEach(function(x,i){x.style.setProperty('--r',i)});vis(0);stage(1);
+say('A purchase manager needs a supplier…','They search on Google before calling anyone.')}
+function lead(ic,t,sub){var d=document.createElement('div');d.className='ss-lead';d.innerHTML='<i>'+ic+'</i><div><b>'+t+'</b><span>'+sub+'</span></div>';leads.appendChild(d)}
+function run(){reset();
+for(var i=1;i<=Q.length;i++)(function(i){at(300+i*45,function(){q.textContent=Q.slice(0,i)})})(i);
+at(2500,function(){el.classList.add('show-res');});
+at(3100,function(){stage(2);el.classList.add('missing');vis(4);say('Your competitors show up. You don’t.','Buyers shortlist them and never see your company.')});
+at(5600,function(){stage(3);el.classList.remove('missing');say('Schramm AdLabs starts SEO work','Targeting the exact searches your buyers use.')});
+chips.forEach(function(c,i){at(5900+i*260,function(){c.classList.add('on')})});
+at(7600,function(){el.classList.add('you-in');rank(4);vis(30);say('Your company enters page 1','Rankings climb as Google trusts your pages.')});
+at(9000,function(){rank(2);vis(62)});
+at(10400,function(){rank(0);vis(96);el.classList.add('you-top');stage(4);say('You’re now #1 for your product','Maximum visibility to buyers searching right now.')});
+at(12000,function(){stage(5);say('Visibility turns into enquiries','Buyers find you first and contact you directly.');lead('✉','New website enquiry','RFQ: 5,000 L SS tank · Pune')});
+at(12900,function(){lead('☏','WhatsApp enquiry','Purchase manager, pharma plant')});
+at(13800,function(){lead('☎','Inbound call','Bulk order discussion · Gujarat')});
+at(17500,run)}
+if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){reset();q.textContent=Q;el.classList.add('show-res','you-in','you-top');rank(0);vis(96);stage(5);
+chips.forEach(function(c){c.classList.add('on')});say('After SEO: your company ranks #1','Visibility turns into enquiries.');lead('✉','New website enquiry','RFQ: 5,000 L SS tank · Pune');return}
+reset();
+if('IntersectionObserver' in window){new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&!running){running=true;run()}else if(!e.isIntersecting&&running){running=false;reset()}})},{threshold:.35}).observe(el)}else run();
+})();</script>
 </body></html>
